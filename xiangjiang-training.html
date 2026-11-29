@@ -43,7 +43,7 @@
 }
 .event {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: 1fr;
     border: 1px solid var(--line);
     border-radius: 8px;
     overflow: hidden;
@@ -75,6 +75,11 @@ html:not([lang^="zh"]) .courses h3 {
     letter-spacing: 0;
     overflow-wrap: anywhere;
 }
+.event-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.event + .event { margin-top: 24px; }
+.event-copy { width: 100%; min-height: 186px; display: flex; flex-direction: column; align-items: flex-start; }
+.event-copy h3 { margin: 8px 0 12px; }
+.event-copy a { margin-top: auto; padding-top: 8px; }
 </style>
 </head>
 <body>
@@ -119,9 +124,15 @@ html:not([lang^="zh"]) .courses h3 {
 <section class="wrap" aria-labelledby="updates">
 <h2 class="heading" id="updates" data-i18n="training.updates">培训动态</h2>
 <article class="event">
-<img src="assets/news/2026-09-02/news-260902-img11.jpg" alt="讲习班授课教师与学员现场交流" loading="lazy">
-<div class="event-copy"><h3 data-i18n="training.event">已举办 · 2026年热物理性能理论及应用讲习班</h3><p data-i18n="training.date">2026 年 8 月 28–31 日 · 湖南长沙</p>
-<a href="news/2026-09-02.html" data-i18n="training.review">查看培训回顾 →</a></div>
+<div class="event-copy"><p>2026-09-02</p><h3 data-i18n="training.event">已举办 · 2026年热物理性能理论及应用讲习班</h3>
+<a href="news/2026-09-02.html" data-i18n="training.review">查看详情 →</a></div>
+</article>
+<article class="event event-notice">
+<div class="event-copy">
+<p>2026-08-15</p>
+<h3 data-i18n="training.noticeTitle">2026年热物性理论与计算讲习班将于8月28日在长沙举办</h3>
+<a href="news/2026-08-15.html" data-i18n="training.notice">查看详情 →</a>
+</div>
 </article></section>
 </main>
 <footer>
@@ -196,9 +207,17 @@ translations.training = {
     "en": "28–31 August 2026 · Changsha, Hunan",
     "fr": "28–31 août 2026 · Changsha, Hunan"
   },
+  "noticeTitle": {
+    "zh": "2026年热物性理论与计算讲习班将于8月28日在长沙举办",
+    "en": "2026 Workshop on Thermophysical Theory and Computation to Open in Changsha on 28 August"
+  },
+  "notice": {
+    "zh": "查看详情 →",
+    "en": "View details →"
+  },
   "review": {
-    "zh": "查看培训回顾 →",
-    "en": "Read the workshop recap →",
+    "zh": "查看详情 →",
+    "en": "View details →",
     "fr": "Retour sur la formation →"
   }
 };

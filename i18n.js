@@ -1,4 +1,67 @@
 const translations = {
+    representatives: {
+    "sendEmail": { "zh": "发送邮箱", "en": "Send email" },
+    "leaveMessage": { "zh": "前往在线留言", "en": "Leave a message" },
+    "viewContacts": { "zh": "查看区域联系人 →", "en": "View regional contacts →" },
+    "metaTitle": {
+        "zh": "联系我们 | 长沙锐睿科技有限公司",
+        "en": "Contact Us | RR-Tek"
+    },
+    "metaDescription": {
+        "zh": "联系锐睿科技亚洲、欧洲及美洲区域代表。",
+        "en": "Contact RR-Tek representatives in Asia, Europe and the Americas."
+    },
+    "title": {
+        "zh": "联系我们",
+        "en": "Contact Us"
+    },
+    "intro": {
+        "zh": "找到您所在区域的联系人，获取产品咨询与技术支持。",
+        "en": "Contact your regional representative for product enquiries and technical support."
+    },
+    "heading": {
+        "zh": "区域联系人",
+        "en": "Regional Representatives"
+    },
+    "description": {
+        "zh": "我们期待与您交流，为您的材料研究与设计提供帮助。",
+        "en": "We look forward to supporting your materials research and design."
+    },
+    "asia": {
+        "zh": "亚洲",
+        "en": "Asia"
+    },
+    "europe": {
+        "zh": "欧洲",
+        "en": "Europe"
+    },
+    "americas": {
+        "zh": "美洲",
+        "en": "Americas"
+    },
+    "asiaName": {
+        "zh": "毛鸿",
+        "en": "Hong Mao"
+    },
+    "europeName": {
+        "zh": "谭静",
+        "en": "Jing Tan"
+    },
+    "americasName": {
+        "zh": "曾银平",
+        "en": "Yinping Zeng"
+    },
+    "email": {
+        "zh": "邮箱",
+        "en": "Email"
+    },
+    "phone": {
+        "zh": "电话",
+        "en": "Phone"
+    }
+},
+
+
     brand: {
         slogan: {
             zh: "专注科研软件、材料数据库与智能设计",

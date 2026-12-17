@@ -1,5 +1,15 @@
 const newsData = [
 {
+    date: "2026-12-17",
+    title: {
+        zh: "2027年晶体塑性有限元理论与应用讲习班第一轮通知",
+        en: "First Announcement: 2027 Crystal Plasticity Finite Element Theory and Applications Workshop"
+    },
+    detailText: { zh: "查看详情", en: "Read More", fr: "Lire la suite" },
+    url: "news/2026-12-17.html"
+},
+
+{
     "date": "2026-11-24",
     "title": {
         "zh": "长沙锐睿科技参加第二十一届全国相图学术会议",

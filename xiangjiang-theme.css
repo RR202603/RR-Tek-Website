@@ -1,0 +1,30 @@
+/* Shared Xiangjiang Training banner: add xiangjiang-hero to a detail-hero. */
+.detail-hero.xiangjiang-hero {
+    min-height: 340px;
+    background-image:
+        linear-gradient(90deg, rgba(10, 37, 80, .94) 0%, rgba(12, 44, 90, .84) 38%, rgba(13, 48, 96, .35) 76%, rgba(13, 48, 96, .22) 100%),
+        url("assets/xiangjiang-training-illustration.jpg");
+    background-size: cover;
+    background-position: center 100%;
+    background-repeat: no-repeat;
+}
+
+.xiangjiang-hero h1,
+.xiangjiang-hero h2,
+.xiangjiang-hero .detail-intro,
+.xiangjiang-hero .detail-kicker,
+.xiangjiang-hero .training-description {
+    text-shadow: 0 1px 8px rgba(5, 25, 58, .55);
+}
+
+.xiangjiang-hero h1 { max-width: 850px; }
+
+@media (max-width: 730px) {
+    .detail-hero.xiangjiang-hero {
+        min-height: 300px;
+        background-position: 58% 100%;
+        background-image:
+            linear-gradient(90deg, rgba(10, 37, 80, .94), rgba(12, 44, 90, .65)),
+            url("assets/xiangjiang-training-illustration.jpg");
+    }
+}

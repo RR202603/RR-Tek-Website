@@ -28,3 +28,8 @@
             url("assets/xiangjiang-training-illustration.jpg");
     }
 }
+
+/* Keep the first navigation link reachable when the mobile menu scrolls. */
+@media (max-width: 768px) {
+    .xiangjiang-themed .nav-menu { justify-content: flex-start; }
+}
